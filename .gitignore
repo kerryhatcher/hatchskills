@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.cursor/
+.idea/
+
+# AI agent directories (local installs, not source)
+.agent/
+.agents/
+
+# Logs
+*.log
+
+# Firecrawl cache
+.firecrawl/
